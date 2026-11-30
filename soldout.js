@@ -26,5 +26,6 @@
 //   Sweater Polo Strip Putih Abu
 //   Cardigan Putih Strip Biru
 
-var HABIS_LIST = [
+var HABIS_LIST = ["Kaos Strip Lilac Rempel",
+ "Cardigan Kabel Hitam"
 ];
