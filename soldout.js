@@ -26,5 +26,6 @@
 //   Sweater Polo Strip Putih Abu
 //   Cardigan Putih Strip Biru
 
-var HABIS_LIST = ["Cardigan rajut Abu Pita Navy, Cardigan Kabel Hitam"
+var HABIS_LIST = ["Cardigan rajut Abu Pita Navy,
+                  Cardigan Kabel Hitam"
 ];
